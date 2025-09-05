@@ -1,0 +1,16 @@
+El módulo api.py permite cargar datos de análisis de suelos desde un archivo Excel,
+filtrar registros según departamento, municipio y cultivo, y procesar variables  
+edáficas relevantes (pH, fósforo y potasio). Reemplaza valores no disponibles ("ND")
+por valores nulos y realiza imputación de datos faltantes usando la mediana. 
+Además, calcula la mediana de las variables seleccionadas para facilitar el análisis
+estadístico. Este módulo es fundamental para la gestión y procesamiento de la 
+información agrícola.
+
+La función obtener_datos_usuario solicita al usuario ingresar el departamento, municipio, cultivo y el número de registros a consultar. 
+Estandariza las entradas convirtiendo el departamento y municipio a mayúsculas y el cultivo a formato capitalizado. 
+Verifica que el límite de registros sea un número entero, mostrando un mensaje de error si no es válido. 
+Retorna una tupla con los valores ingresados, lista para ser utilizada en en el filtrado de datos.
+
+
+
+
